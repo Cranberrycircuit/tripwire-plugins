@@ -1,0 +1,41 @@
+{
+  "catalog": "Cranberrycircuit's Tripwire plugins",
+  "format": 1,
+  "plugins": [
+    {
+      "id": "github_releases",
+      "name": "GitHub Releases",
+      "devil": "Fox Devil",
+      "version": "1.0",
+      "author": "Cranberrycircuit",
+      "description": "Pings when a GitHub project you follow publishes a new release.",
+      "tripwire": "4",
+      "sites": [
+        "api.github.com"
+      ],
+      "color": "#f28c28",
+      "changes": "First release.",
+      "file": "plugins/github_releases.py",
+      "sha256": "bba322538977efcae16fc0a27ab39b1c06248f735d3469d70533ca41b466f905",
+      "size": 3521
+    },
+    {
+      "id": "player_peaks",
+      "name": "Player Peaks",
+      "devil": "Ghost Devil",
+      "version": "1.0",
+      "author": "Cranberrycircuit",
+      "description": "Pings when a Steam game you follow hits a new player-count record.",
+      "tripwire": "4",
+      "sites": [
+        "api.steampowered.com",
+        "store.steampowered.com"
+      ],
+      "color": "#7fb7be",
+      "changes": "First release.",
+      "file": "plugins/player_peaks.py",
+      "sha256": "8909dd11eda64e32ffc25ab30a667e8eb24735fb58b2765abf79abb792aa6ab7",
+      "size": 5633
+    }
+  ]
+}
