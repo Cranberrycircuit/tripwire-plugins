@@ -83,14 +83,17 @@ class PlayerPeaks(FollowTool):
             elif now > peak:
                 st.update(peak=now, peak_at=int(time.time()))  # a small new high: remembered quietly
             st["now"], st["now_at"] = now, int(time.time())
-            self.items[gid] = [{"key": gid, "follow": gid, "title": f["name"], "url": f"https://store.steampowered.com/app/{gid}/",
-                                "image": ART.format(gid), "big": n(now), "small": "playing now",
-                                "line": f"Record since you followed: {n(st['peak'])}", "at": st.get("peak_at")}]
             self.pause()
         return alerts
 
     def ui(self):
-        items = [i for f in self.follows for i in self.items.get(str(f["id"]), [])]
+        items = []  # drawn from what's remembered, so a restart or a reinstall shows the last counts at once
+        for f in self.follows:
+            gid, st = str(f["id"]), self.state.get(str(f["id"])) or {}
+            if st.get("now") is not None:
+                items.append({"key": gid, "follow": gid, "title": f["name"], "url": f"https://store.steampowered.com/app/{gid}/",
+                              "image": ART.format(gid), "big": n(st["now"]), "small": "playing now",
+                              "line": f"Record since you followed: {n(st['peak'])}", "at": st.get("peak_at")})
         return {"board": {"spot_title": "Playing right now", "items": items, "tiles": "wide",
                           "empty": "Follow a Steam game below (a name or its app ID).",
                           "find": {"placeholder": "Steam game name or app ID", "button": "Follow"},
