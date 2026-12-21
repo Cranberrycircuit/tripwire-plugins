@@ -3,6 +3,22 @@
   "format": 1,
   "plugins": [
     {
+      "id": "fitgirl",
+      "name": "Repacks",
+      "devil": "Fitgirl Devil",
+      "version": "0.1",
+      "author": "you",
+      "description": "What it watches, in one line.",
+      "tripwire": "4",
+      "sites": [
+        "fitgirl-repacks.site"
+      ],
+      "color": "#8e4ec6",
+      "file": "plugins/fitgirl.py",
+      "sha256": "dc31b0f9f4554c4ac8b41742edaef1b2c15dd87d24ef07eae7918989c72f9f87",
+      "size": 13312
+    },
+    {
       "id": "github_releases",
       "name": "GitHub Releases",
       "devil": "Fox Devil",
@@ -37,5 +53,6 @@
       "sha256": "8a2d169de387122d64b3880497e61c7f62945eeb5d72c1304f0f2271172991fd",
       "size": 5803
     }
-  ]
+  ],
+  "updated": "2026-12-21"
 }
