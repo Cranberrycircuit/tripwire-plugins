@@ -2,8 +2,6 @@
 
 The plugin catalog for **Tripwire V4**. Tripwire's **Market** tab reads [`index.json`](index.json) from this repo and offers every plugin in it.
 
-Think of it as a shop's shelf list: `index.json` says what's on the shelf, what each item is, and its fingerprint. The plugins themselves sit in [`plugins/`](plugins).
-
 ## Plugins
 
 | Devil | Job | Talks to |
