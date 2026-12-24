@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tripwire Queue privacy policy</title>
+<meta name="description" content="What Tripwire Queue does with your YouTube data: it stays on your computer.">
+<style>
+body{margin:0;background:#0d0d0f;color:#e8e6e3;font:17px/1.6 system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem;border-bottom:2px solid #e5484d;padding-bottom:.75rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem}
+a{color:#ff8a8d}
+code{background:#1d1d21;padding:.1em .35em;border-radius:4px;overflow-wrap:anywhere}
+li{margin:.35rem 0}
+.dim{color:#a5a29d}
+</style>
+</head>
+<body>
+<main>
+<h1>Tripwire Queue privacy policy</h1>
+<p class="dim">Last updated: 24 December 2026</p>
+<p>Tripwire Queue is a part of Tripwire, a program that runs on your own computer. In short: your data stays on that computer, and the developer never receives it.</p>
+
+<h2>YouTube and Google</h2>
+<p>Tripwire Queue uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google handles your data under the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What it accesses and why</h2>
+<p>When you connect your YouTube account, you give Tripwire Queue the permission "Manage your YouTube account" (<code>https://www.googleapis.com/auth/youtube</code>). It uses that permission only to:</p>
+<ul>
+<li>create one private playlist called "Tripwire queue";</li>
+<li>add videos to that playlist;</li>
+<li>read public details (such as length and live status) of the videos it's about to add.</li>
+</ul>
+<p>It doesn't read your watch history, subscriptions, comments or other playlists, and it doesn't ask for your name or email address.</p>
+
+<h2>What it stores</h2>
+<p>These are kept in Tripwire's own files on your computer (<code>config.toml</code>, <code>state.json</code> and its backup copy <code>state.json.bak</code>):</p>
+<ul>
+<li>the sign-in tokens Google gives it, so you don't have to sign in every time;</li>
+<li>the Client ID and Client Secret you entered;</li>
+<li>the ID of the playlist it made;</li>
+<li>the IDs of videos it has already seen, and a list of the videos it queued or skipped (title, channel, picture link, date). While your account is connected, entries older than 29 days are removed from that list.</li>
+</ul>
+
+<h2>Who it shares data with</h2>
+<p>Nobody. Tripwire Queue talks directly to Google and YouTube. The developer has no server, and your data is never sent to the developer, sold, used for advertising, or passed to anyone else. Nobody but you can read it, unless you give someone access to your computer or to your Tripwire dashboard.</p>
+<p>Tripwire Queue's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Cookies, ads and tracking</h2>
+<p>Tripwire Queue shows no ads and has no analytics or tracking. If you open Tripwire's dashboard from another device, one cookie keeps that device signed in to your own Tripwire. Video pictures on its page load straight from YouTube, so YouTube sees that request like any other visit.</p>
+
+<h2>Taking the permission back</h2>
+<ul>
+<li>Press <b>Disconnect</b> on Tripwire's Queue tab. The tokens are removed from Tripwire and Google is told to cancel them. The backup copy is overwritten the next time Tripwire backs up.</li>
+<li>Or remove the app on <a href="https://security.google.com/settings/security/permissions">Google's security settings page</a>.</li>
+</ul>
+
+<h2>Deleting the data</h2>
+<p>Disconnecting leaves the video list and the playlist ID on your computer. To delete them, close Tripwire and delete <code>state.json</code> and <code>state.json.bak</code> from its folder. That also resets what Tripwire's other tools remember. Deleting them doesn't affect anything stored by YouTube: the playlist stays on your account until you delete it there.</p>
+
+<h2>Contact</h2>
+<p>For questions or complaints, <a href="https://github.com/Cranberrycircuit/tripwire-plugins/issues">open an issue on GitHub</a>. Issues are public, so leave out personal details.</p>
+<p>If this policy changes, the new version appears on this page with a new date.</p>
+<p><a href="./">Back to Tripwire Queue</a></p>
+</main>
+</body>
+</html>
