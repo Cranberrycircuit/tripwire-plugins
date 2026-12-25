@@ -3,6 +3,18 @@
   "format": 1,
   "plugins": [
     {
+    "id": "pulse",
+    "name": "Pulse",
+    "devil": "Cosmos Devil",
+    "version": "1.0",
+    "author": "Cranberrycircuit",
+    "description": "New AI Dungeon scenarios from creators you pick, sent to Discord as a file. Reads through your own signed-in browser tab.",
+    "tripwire": "4.1",
+    "sites": ["discord.com", "discordapp.com", "images.aidungeon.com"],
+    "color": "#e0559b",
+    "changes": "First release.",
+    }
+    {
       "id": "fitgirl",
       "name": "Repacks",
       "devil": "Fitgirl Devil",
